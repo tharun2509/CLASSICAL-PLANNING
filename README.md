@@ -31,6 +31,7 @@ actions = {
 plan = find_plan(initial_state, goal_state, actions)
 print(plan)
 # Output:
-['move_A_to_B', 'move_B_to_C']
+<img width="1200" height="212" alt="image" src="https://github.com/user-attachments/assets/9e9e37ba-d4a1-4b4d-8e7d-ed76217723bd" />
+
 # Please Prepare Solution or Definition For the method find_plan(initial_state, goal_state, actions)
 ## You Can use any of the searching Strategies for planning and executing a sequence of actions. You can also look in to the Code given in the Repository.
